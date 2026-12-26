@@ -1,0 +1,122 @@
+[
+  {
+    "placeName": "Shree Dham",
+    "placeState": "Gujarat",
+    "placeCity": "Ahmedabad",
+    "placeAddress": "Near CG Road, Navrangpura",
+    "placePincode": 380009,
+    "isFoodDelivered": false,
+    "worker": null,
+    "food": null,
+    "latitude": 23.0368,
+    "longitude": 72.5610
+  },
+  {
+    "placeName": "Radhe Residency",
+    "placeState": "Gujarat",
+    "placeCity": "Surat",
+    "placeAddress": "Opposite VR Mall, Dumas Road",
+    "placePincode": 395007,
+    "isFoodDelivered": false,
+    "worker": null,
+    "food": null,
+    "latitude": 21.1702,
+    "longitude": 72.8311
+  },
+  {
+    "placeName": "Gokul Villa",
+    "placeState": "Gujarat",
+    "placeCity": "Vadodara",
+    "placeAddress": "Near Sayaji Garden, Alkapuri",
+    "placePincode": 390007,
+    "isFoodDelivered": false,
+    "worker": null,
+    "food": null,
+    "latitude": 22.3072,
+    "longitude": 73.1812
+  },
+  {
+    "placeName": "Shanti Niketan",
+    "placeState": "Gujarat",
+    "placeCity": "Rajkot",
+    "placeAddress": "150 Feet Ring Road",
+    "placePincode": 360005,
+    "isFoodDelivered": false,
+    "worker": null,
+    "food": null,
+    "latitude": 22.3039,
+    "longitude": 70.8022
+  },
+  {
+    "placeName": "Dwarkesh Dham",
+    "placeState": "Gujarat",
+    "placeCity": "Dwarka",
+    "placeAddress": "Near Dwarkadhish Temple",
+    "placePincode": 361335,
+    "isFoodDelivered": false,
+    "worker": null,
+    "food": null,
+    "latitude": 22.2442,
+    "longitude": 68.9685
+  },
+  {
+    "placeName": "Krishna Residency",
+    "placeState": "Gujarat",
+    "placeCity": "Bhavnagar",
+    "placeAddress": "Near Victoria Park",
+    "placePincode": 364002,
+    "isFoodDelivered": false,
+    "worker": null,
+    "food": null,
+    "latitude": 21.7645,
+    "longitude": 72.1519
+  },
+  {
+    "placeName": "Siddheshwar Complex",
+    "placeState": "Gujarat",
+    "placeCity": "Junagadh",
+    "placeAddress": "Near Girnar Taleti",
+    "placePincode": 362001,
+    "isFoodDelivered": false,
+    "worker": null,
+    "food": null,
+    "latitude": 21.5222,
+    "longitude": 70.4579
+  },
+  {
+    "placeName": "Om Heights",
+    "placeState": "Gujarat",
+    "placeCity": "Gandhinagar",
+    "placeAddress": "Sector 21",
+    "placePincode": 382021,
+    "isFoodDelivered": false,
+    "worker": null,
+    "food": null,
+    "latitude": 23.2156,
+    "longitude": 72.6369
+  },
+  {
+    "placeName": "Mahadev Dham",
+    "placeState": "Gujarat",
+    "placeCity": "Anand",
+    "placeAddress": "Near Sardar Patel University",
+    "placePincode": 388001,
+    "isFoodDelivered": false,
+    "worker": null,
+    "food": null,
+    "latitude": 22.5645,
+    "longitude": 72.9289
+  },
+  {
+    "placeName": "Shiv Shakti Bhavan",
+    "placeState": "Gujarat",
+    "placeCity": "Mehsana",
+    "placeAddress": "Near Modhera Cross Road",
+    "placePincode": 384002,
+    "isFoodDelivered": false,
+    "worker": null,
+    "food": null,
+    "latitude": 23.5880,
+    "longitude": 72.3693
+  }
+]
